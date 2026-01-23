@@ -1,27 +1,37 @@
 {
-  "../../../../../@crx/manifest": {
+  "../../../../@crx/manifest": {
     "file": "assets/crx-manifest.js-CLR__4Lf.js",
     "name": "crx-manifest.js",
-    "src": "../../../../../@crx/manifest",
+    "src": "../../../../@crx/manifest",
     "isEntry": true
   },
+  "_App-DdcidtR1.js": {
+    "file": "assets/App-DdcidtR1.js",
+    "name": "App"
+  },
   "content.tsx-loader.js": {
-    "file": "assets/content.tsx-loader-C1-ehuvF.js",
+    "file": "assets/content.tsx-loader-QUAyDzww.js",
     "src": "content.tsx-loader.js"
   },
   "index.html": {
-    "file": "assets/index.html-BTV_3pxC.js",
+    "file": "assets/index.html-D1QvpcHE.js",
     "name": "index.html",
     "src": "index.html",
     "isEntry": true,
+    "imports": [
+      "_App-DdcidtR1.js"
+    ],
     "css": [
-      "assets/index-BSe88rNw.css"
+      "assets/index-CDkrtk3n.css"
     ]
   },
   "src/content.tsx": {
-    "file": "assets/content.tsx-D2CyOEd1.js",
+    "file": "assets/content.tsx-DPM5FNSv.js",
     "name": "content.tsx",
     "src": "src/content.tsx",
-    "isEntry": true
+    "isEntry": true,
+    "imports": [
+      "_App-DdcidtR1.js"
+    ]
   }
 }

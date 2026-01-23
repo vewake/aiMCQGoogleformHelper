@@ -12,7 +12,7 @@
   "content_scripts": [
     {
       "js": [
-        "assets/content.tsx-loader-C1-ehuvF.js"
+        "assets/content.tsx-loader-QUAyDzww.js"
       ],
       "matches": [
         "https://docs.google.com/forms/*"
@@ -25,7 +25,8 @@
         "https://docs.google.com/*"
       ],
       "resources": [
-        "assets/content.tsx-D2CyOEd1.js"
+        "assets/App-DdcidtR1.js",
+        "assets/content.tsx-DPM5FNSv.js"
       ],
       "use_dynamic_url": false
     }
